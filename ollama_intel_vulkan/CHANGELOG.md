@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.40.22
+
+- Update Ollama to 0.40.22.
+
 ## 0.40.21
 
 - Update Ollama to 0.40.21.
