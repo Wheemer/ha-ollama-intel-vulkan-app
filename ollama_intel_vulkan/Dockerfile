@@ -1,5 +1,5 @@
 ARG BUILD_FROM=ghcr.io/home-assistant/amd64-base-debian:trixie
-ARG OLLAMA_VERSION=0.40.23
+ARG OLLAMA_VERSION=0.40.24
 
 FROM ollama/ollama:${OLLAMA_VERSION} AS ollama
 
